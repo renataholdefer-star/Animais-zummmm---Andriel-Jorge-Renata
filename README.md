@@ -1,2 +1,2 @@
-# Animais-zummmm---Andriel-Jorge-Renata
+# Animais-zummmm-Ana-Andriel-Jorge-Renata
 Zoológico de pseudocódigo 🤟🤟
